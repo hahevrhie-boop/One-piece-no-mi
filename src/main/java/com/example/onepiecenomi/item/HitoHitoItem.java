@@ -11,7 +11,7 @@ public class HitoHitoItem extends Item {
     @Override
     public ItemStack finishUsingItem(ItemStack stack, Level level, LivingEntity entity) {
         if (entity instanceof Player player && !level.isClientSide()) {
-            player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 6000, 1));
+            player.addEffect(new MobEffectInstance(MobEffects.SPEED, 6000, 1));
             player.addEffect(new MobEffectInstance(MobEffects.JUMP_BOOST, 6000, 1));
             player.addEffect(new MobEffectInstance(MobEffects.STRENGTH, 6000, 1));
             player.addEffect(new MobEffectInstance(MobEffects.RESISTANCE, 6000, 1));
