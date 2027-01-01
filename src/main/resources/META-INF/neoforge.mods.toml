@@ -10,4 +10,4 @@ displayName="One Piece no Mi"
 [[dependencies.onepiecenomi]]
 modId="neoforge"
 type="required"
-versionRange="[21.11.0,)"
+versionRange="[21.11.45,)"
