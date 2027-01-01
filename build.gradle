@@ -2,8 +2,24 @@ plugins {
     id 'java'
     id 'net.neoforged.moddev' version '2.0.144'
 }
+
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
-runs { client {} server {} }
-dependencies {
-    implementation "net.neoforged:neoforge:${neo_version}"
+
+neoForge {
+    version = "21.11.45"
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+        }
+    }
+
+    mods {
+        onepiecenomi {
+            sourceSet sourceSets.main
+        }
+    }
 }
