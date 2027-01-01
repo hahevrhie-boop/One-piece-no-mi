@@ -13,8 +13,8 @@ public class HitoHitoItem extends Item {
         if (entity instanceof Player player && !level.isClientSide()) {
             player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 6000, 1));
             player.addEffect(new MobEffectInstance(MobEffects.JUMP, 6000, 1));
-            player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, 6000, 1));
-            player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 6000, 1));
+            player.addEffect(new MobEffectInstance(MobEffects.STRENGTH, 6000, 1));
+            player.addEffect(new MobEffectInstance(MobEffects.RESISTANCE, 6000, 1));
         }
         return super.finishUsingItem(stack, level, entity);
     }
